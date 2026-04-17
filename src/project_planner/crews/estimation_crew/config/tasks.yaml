@@ -1,0 +1,4 @@
+estimation_task:
+  description: >
+    Estimate the effort (person‑months) and cost for {project}.
+  expected_output: "A detailed estimation report."

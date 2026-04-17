@@ -1,0 +1,30 @@
+[project]
+name = "project_planner"
+version = "0.1.0"
+description = "A project planner using crewAI to understand mutli-crew flow"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[anthropic,tools]==1.10.1",
+    "lancedb>=0.30.1",
+    "langsmith>=0.7.22",
+    "opentelemetry-instrumentation-crewai>=0.48.1",
+    "opentelemetry-instrumentation-openai>=0.48.1",
+    "streamlit>=1.24.0",
+]
+
+[project.scripts]
+kickoff = "project_planner.main:kickoff"
+run_crew = "project_planner.main:kickoff"
+plot = "project_planner.main:plot"
+run_with_trigger = "project_planner.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+override-dependencies = ["lancedb; sys_platform != 'win32'"]
+
+[tool.crewai]
+type = "flow"

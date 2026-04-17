@@ -1,0 +1,77 @@
+
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# CrewAI and Streamlit caches
+.streamlit/
+.crewai_cache/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# Large files
+*.pkl
+*.pickle
+*.tar.gz
+*.zip
+
+# OS-specific
+Thumbs.db
+.DS_Store
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.Python

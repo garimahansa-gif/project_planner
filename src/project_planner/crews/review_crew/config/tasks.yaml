@@ -1,0 +1,9 @@
+review_task:
+  description: >
+    Create a final project plan for {project}.
+    Use the following information:
+    - Research: {research}
+    - Architecture: {architecture}
+    - Estimation: {estimation}
+    Output a clear, actionable plan.
+  expected_output: "A comprehensive project plan."

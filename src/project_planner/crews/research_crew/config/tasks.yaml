@@ -1,0 +1,4 @@
+research_task:
+  description: >
+    Research the market for {project}. Identify key trends, competitors, and opportunities.
+  expected_output: "A concise summary of market research findings."

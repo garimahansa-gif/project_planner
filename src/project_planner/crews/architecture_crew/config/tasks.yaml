@@ -1,0 +1,4 @@
+architecture_task:
+  description: >
+    Design the architecture for {project}. Consider scalability, reliability, and cost.
+  expected_output: "A high‑level architecture description."
